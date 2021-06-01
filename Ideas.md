@@ -1,5 +1,5 @@
 - Include calculator on budget creation pages
-- Financial advice api that displays different link every day or each time page renders
+- Financial advice api that displays different link every day or each time page renders (maybe doughroller.net and use most recent article)
 - Budgeting templates (aggressive saving, moderate saving, low saving) etc. 
 - Income after tax calculator
 - Maybe try using currency converter or allowing currency change on whole page
