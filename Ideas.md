@@ -2,3 +2,4 @@
 - Financial advice api that displays different link every day or each time page renders
 - Budgeting templates (aggressive saving, moderate saving, low saving) etc. 
 - Income after tax calculator
+- Maybe try using currency converter or allowing currency change on whole page
