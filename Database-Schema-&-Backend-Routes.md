@@ -3,7 +3,7 @@
 
 # Backend Routes
 ## Users
-`GET /api/users/
+`GET /api/users/`
 
 
 
