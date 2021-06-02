@@ -1,1 +1,2 @@
-![](/home/marshall/app_academy_code_projects/Floom_project/Images/Database_scheme.png)
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/home/marshall/app_academy_code_projects/Floom_project/Images/Database_schema.png|alt=Database_schema]]
