@@ -1,1 +1,1 @@
-[[https://github.com/home/marshall/app_academy_code_projects/Floom_project/Images/Database_schema.png|alt=Database_schema]]
+[[https://github.com/marshall/app_academy_code_projects/Floom_project/Images/Database_schema.png|alt=Database_schema]]
