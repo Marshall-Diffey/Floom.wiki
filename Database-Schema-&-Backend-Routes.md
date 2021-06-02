@@ -1,1 +1,1 @@
-![](Images/Database_schema.png)
+![](/Images/Database_schema.png)
