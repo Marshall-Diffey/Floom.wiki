@@ -4,6 +4,7 @@
 # Backend Routes
 ## Users
 `GET /api/users/`
+- Returns
 
 
 
