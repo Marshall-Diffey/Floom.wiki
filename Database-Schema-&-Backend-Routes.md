@@ -5,6 +5,7 @@
 ### Users
 `GET /api/auth`
 - Authorize user
+
 `PUT /api/auth`
 - Update user account information
 `POST /api/auth/login`
