@@ -1,1 +1,1 @@
-![](/Images/Database_schema.png)
+/home/marshall/app_academy_code_projects/Floom_project/Images/Database_scheme.png
