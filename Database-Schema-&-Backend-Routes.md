@@ -2,7 +2,7 @@
 [[https://github.com/Marshall-Diffey/Floom/blob/main/Images/Database_schema.PNG|alt=Database_schema]]
 
 # Backend Routes
-Users
+### Users
 `GET /api/auth`
 - Authorize user
 `PUT /api/auth`
