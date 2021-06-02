@@ -1,1 +1,3 @@
-asdf
+## Front End Routes
+### Landing Page
+`GET /`
