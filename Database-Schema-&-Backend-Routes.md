@@ -3,8 +3,19 @@
 
 # Backend Routes
 ## Users
-`GET /api/users/`
-- Returns
+`GET /api/auth`
+- Authorize user
+`PUT /api/auth`
+- Update user account information
+`POST /api/auth/login`
+- Login user
+`GET /api/auth/logout`
+- Logout user
+`POST /api/auth/signup`
+- Sign up for account
+`GET /api/auth/unauthorized`
+- Flask-login authentication failure
+
 
 
 
